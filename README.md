@@ -59,7 +59,7 @@ A multi-tenant SaaS platform designed for barbershops and beauty businesses, com
 
 **Focus:** SaaS architecture, multi-tenancy, business automation, and mobile development.
 
-[Website](https://barbexapp.com/)
+
 
 ### Digitech Core
 A business management platform for retail and repair businesses, covering inventory, point-of-sale, e-commerce, repair management, electronic invoicing, and financial operations.
@@ -83,7 +83,6 @@ A full-stack e-commerce platform featuring product catalogs, search and filterin
 
 **Focus:** E-commerce architecture, responsive interfaces, and business workflows.
 
-[Website](https://importaciones.digitech.com.uy/)
 
 ### Axis
 A personal productivity and lifestyle application combining workout tracking, cycling analytics, personal finances, habits, and notes.
