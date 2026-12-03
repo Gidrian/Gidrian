@@ -55,9 +55,11 @@ I enjoy turning complex business requirements into reliable, maintainable softwa
 ## Selected Projects
 
 ### Barbexapp
-A multi-tenant SaaS platform designed for barbershops and beauty businesses, combining appointment scheduling, staff management, inventory, point-of-sale, financial reporting, and customer-facing booking websites.
+Multi-tenant SaaS platform for barbershop management, featuring appointment scheduling, branch-level authorization, payment processing and PostgreSQL row-level security.
 
-**Focus:** SaaS architecture, multi-tenancy, business automation, and mobile development.
+**Stack:** TypeScript, Vue, Fastify, PostgreSQL, Redis, React Native.
+
+[Project showcase](https://github.com/Gidrian/barbexapp-showcase) · [Website](https://barbexapp.com)
 
 
 
