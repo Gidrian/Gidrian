@@ -13,6 +13,46 @@ I enjoy turning complex business requirements into reliable, maintainable softwa
 - 📚 Currently expanding my knowledge of cloud computing, AWS, and DevOps
 - 🌐 Native Spanish speaker with full professional English proficiency
 
+## Selected Projects
+
+### Barbexapp
+Multi-tenant SaaS platform for barbershop management, featuring appointment scheduling, branch-level authorization, payment processing and PostgreSQL row-level security.
+
+**Stack:** TypeScript, Vue, Fastify, PostgreSQL, Redis, React Native.
+
+[Project showcase](https://github.com/Gidrian/barbexapp-showcase) · [Website](https://barbexapp.com)
+
+### Digitech Core
+Multi-tenant business management platform covering retail operations, inventory, point of sale, repair management, e-commerce and electronic invoicing. Designed around schema-per-tenant isolation, transactional inventory operations and integrated business workflows.
+
+**Stack:** TypeScript, NestJS, Vue, PostgreSQL, Prisma, Redis, Docker.
+
+[Website](https://digitech.com.uy)
+
+### VPS Health
+Lightweight infrastructure monitoring system featuring a Go-based Linux agent and a native Android application, with secure device enrollment, Prometheus integration, container lifecycle tracking and infrastructure health insights.
+
+**Stack:** Go, Kotlin, Jetpack Compose, Prometheus, Docker, SQLite, Linux.
+
+[Project showcase](https://github.com/Gidrian/vps-health-showcase)
+
+### UCFE Adapter
+Electronic invoicing middleware connecting business applications with Uruguay's electronic fiscal document ecosystem.
+
+**Focus:** SOAP and REST integrations, XML processing, fiscal compliance, authentication, and transaction reliability.
+
+### DND Importaciones
+A full-stack e-commerce platform featuring product catalogs, search and filtering, shopping carts, checkout, order management, and administrative tools.
+
+**Focus:** E-commerce architecture, responsive interfaces, and business workflows.
+
+### Axis
+A personal productivity and lifestyle application combining workout tracking, cycling analytics, personal finances, habits, and notes.
+
+**Stack:** Flutter, Dart, SQLite.
+
+> Some projects are private commercial applications. Source code availability depends on ownership, licensing, and confidentiality requirements.
+
 ## Technical Expertise
 
 ### Languages
@@ -51,47 +91,6 @@ I enjoy turning complex business requirements into reliable, maintainable softwa
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-
-## Selected Projects
-
-### Barbexapp
-Multi-tenant SaaS platform for barbershop management, featuring appointment scheduling, branch-level authorization, payment processing and PostgreSQL row-level security.
-
-**Stack:** TypeScript, Vue, Fastify, PostgreSQL, Redis, React Native.
-
-[Project showcase](https://github.com/Gidrian/barbexapp-showcase) · [Website](https://barbexapp.com)
-
-
-
-### Digitech Core
-A business management platform for retail and repair businesses, covering inventory, point-of-sale, e-commerce, repair management, electronic invoicing, and financial operations.
-
-**Focus:** Multi-tenant architecture, PostgreSQL schema isolation, API integrations, authorization, and production infrastructure.
-
-**Stack:** NestJS, TypeScript, Vue 3, PostgreSQL, Prisma, Redis, Docker.
-
-### UCFE Adapter
-Electronic invoicing middleware connecting business applications with Uruguay's electronic fiscal document ecosystem.
-
-**Focus:** SOAP and REST integrations, XML processing, fiscal compliance, authentication, and transaction reliability.
-
-### VPS Health
-An infrastructure monitoring solution combining a lightweight Go agent with a native Android application for monitoring server resources, Docker containers, network activity, and application performance.
-
-**Stack:** Go, Kotlin, Jetpack Compose, Prometheus, Docker.
-
-### DND Importaciones
-A full-stack e-commerce platform featuring product catalogs, search and filtering, shopping carts, checkout, order management, and administrative tools.
-
-**Focus:** E-commerce architecture, responsive interfaces, and business workflows.
-
-
-### Axis
-A personal productivity and lifestyle application combining workout tracking, cycling analytics, personal finances, habits, and notes.
-
-**Stack:** Flutter, Dart, SQLite.
-
-> Some projects are private commercial applications. Source code availability depends on ownership, licensing, and confidentiality requirements.
 
 ## Engineering Interests
 
