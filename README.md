@@ -27,7 +27,7 @@ Multi-tenant business management platform covering retail operations, inventory,
 
 **Stack:** TypeScript, NestJS, Vue, PostgreSQL, Prisma, Redis, Docker.
 
-[Website](https://digitech.com.uy)
+[Project showcase](https://github.com/Gidrian/digitech-core-showcase) · [Website](https://digitech.com.uy)
 
 ### VPS Health
 Lightweight infrastructure monitoring system featuring a Go-based Linux agent and a native Android application, with secure device enrollment, Prometheus integration, container lifecycle tracking and infrastructure health insights.
