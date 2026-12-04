@@ -49,9 +49,11 @@ Multi-branch commerce and distribution platform featuring inventory reservations
 [Project showcase](https://github.com/Gidrian/digitech-operations-showcase) · [Website](https://importaciones.digitech.com.uy/)
 
 ### Axis
-A personal productivity and lifestyle application combining workout tracking, cycling analytics, personal finances, habits, and notes.
+Local-first Flutter application for workout tracking, GPS cycling analytics, personal finance, habits, and notes. Workout history, rides, transactions, notes, and habits stay in SQLite on the device. There is no Axis backend.
 
 **Stack:** Flutter, Dart, SQLite.
+
+[Project showcase](https://github.com/Gidrian/axis-showcase)
 
 > Some projects are private commercial applications. Source code availability depends on ownership, licensing, and confidentiality requirements.
 
