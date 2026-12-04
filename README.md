@@ -41,10 +41,12 @@ Electronic invoicing middleware connecting business applications with Uruguay's 
 
 **Focus:** SOAP and REST integrations, XML processing, fiscal compliance, authentication, and transaction reliability.
 
-### DND Importaciones
-A full-stack e-commerce platform featuring product catalogs, search and filtering, shopping carts, checkout, order management, and administrative tools.
+### Digitech Operations
+Multi-branch commerce and distribution platform featuring inventory reservations, FIFO costing, transactional order processing, customer approval and branch-scoped authorization.
 
-**Focus:** E-commerce architecture, responsive interfaces, and business workflows.
+**Stack:** TypeScript, NestJS, Vue, PostgreSQL, Prisma, Redis, Docker.
+
+[Project showcase](https://github.com/Gidrian/digitech-operations-showcase) · [Website](https://importaciones.digitech.com.uy/)
 
 ### Axis
 A personal productivity and lifestyle application combining workout tracking, cycling analytics, personal finances, habits, and notes.
