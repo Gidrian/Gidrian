@@ -37,9 +37,11 @@ Lightweight infrastructure monitoring system featuring a Go-based Linux agent an
 [Project showcase](https://github.com/Gidrian/vps-health-showcase)
 
 ### UCFE Adapter
-Electronic invoicing middleware connecting business applications with Uruguay's electronic fiscal document ecosystem.
+Electronic invoicing middleware for business applications, featuring transactional fiscal number allocation, XML document generation, SOAP integrations, idempotent issuance, asynchronous acceptance tracking, and fiscal reconciliation.
 
-**Focus:** SOAP and REST integrations, XML processing, fiscal compliance, authentication, and transaction reliability.
+**Stack:** Java, Spring Boot, PostgreSQL, SOAP, XML, REST APIs, Docker.
+
+[Project showcase](https://github.com/Gidrian/ucfe-integration-showcase)
 
 ### Digitech Operations
 Multi-branch commerce and distribution platform featuring inventory reservations, FIFO costing, transactional order processing, customer approval and branch-scoped authorization.
