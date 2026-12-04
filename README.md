@@ -49,7 +49,7 @@ Multi-branch commerce and distribution platform featuring inventory reservations
 [Project showcase](https://github.com/Gidrian/digitech-operations-showcase) · [Website](https://importaciones.digitech.com.uy/)
 
 ### Axis
-Local-first Flutter application for workout tracking, GPS cycling analytics, personal finance, habits, and notes. Workout history, rides, transactions, notes, and habits stay in SQLite on the device. There is no Axis backend.
+Local-first Flutter application for strength training, cycling, personal finance, habits, and notes.
 
 **Stack:** Flutter, Dart, SQLite.
 
