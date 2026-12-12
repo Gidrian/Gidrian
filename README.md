@@ -7,7 +7,7 @@ I'm a software engineer with over 4 years of professional experience building bu
 
 I enjoy turning complex business requirements into reliable, maintainable software. My experience covers the entire development lifecycle, from database design and API development to frontend implementation, infrastructure, and production deployments.
 
-- 🌎 Based in Uruguay
+- 🌎 From Paraguay, living and working in Uruguay
 - 💼 Open to international opportunities and remote work
 - 🛠️ Interested in software architecture, distributed systems, and infrastructure
 - 📚 Currently expanding my knowledge of cloud computing, AWS, and DevOps
