@@ -20,8 +20,7 @@ Multi-tenant SaaS platform for barbershop management, featuring appointment sche
 
 **Stack:** TypeScript, Vue, Fastify, PostgreSQL, Redis, React Native.
 
-[Project showcase](https://github.com/Gidrian/barbexapp-showcase) · [Website](https://barbexapp.com)
-
+[Project showcase](https://github.com/Gidrian/barbexapp-showcase)
 ### Digitech Core
 Multi-tenant business management platform covering retail operations, inventory, point of sale, repair management, e-commerce and electronic invoicing. Designed around schema-per-tenant isolation, transactional inventory operations and integrated business workflows.
 
